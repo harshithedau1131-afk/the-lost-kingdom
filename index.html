@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d19">
+  <title>The Lost Kingdom — Four Chapter Adventure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div><p class="eyebrow">AN ORIGINAL FOUR-CHAPTER ADVENTURE</p><h1>THE LOST KINGDOM</h1></div>
+      <div class="coins">🪙 <span id="coins">0</span></div>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><h3>💗 HEALTH</h3><div id="health" class="hearts"></div></div>
+      <div class="stat"><h3>🛡️ SHIELD</h3><div id="shield" class="hearts"></div></div>
+      <div class="stat"><h3>🧪 POTIONS</h3><div class="big-number" id="potions">2</div></div>
+    </section>
+
+    <section class="chapter">
+      <div><small id="chapter">CHAPTER 01 · FORGOTTEN FOREST</small><h3 id="objective">Find all 3 ancient crystals</h3></div>
+      <div class="crystal-count">✨ <span id="relics">0</span>/3</div>
+    </section>
+
+    <div id="message" class="message" role="status">Welcome, Explorer! Find the 3 ancient crystals.</div>
+
+    <section class="canvas-wrap">
+      <canvas id="game" width="800" height="600" aria-label="The Lost Kingdom game map"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <div class="result-card">
+          <div id="result-icon" class="result-icon">🏆</div>
+          <h2 id="result-title">VICTORY!</h2>
+          <p id="result-text">You saved the Lost Kingdom!</p>
+          <button id="overlayAction">CONTINUE</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="control-info"><h3>🎮 CONTROLS</h3><p>WASD / Arrow Keys = Move</p><p>SPACE = Sword Attack</p><p>H = Use Health Potion</p><p>Defeat bosses and collect the key to unlock each exit.</p></div>
+      <div class="mobile-controls">
+        <button data-dir="up" aria-label="Move up">▲</button>
+        <div><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div>
+        <div class="action-buttons"><button id="attackBtn" class="attack">⚔️ ATTACK</button><button id="healBtn" class="heal">🧪 HEAL</button></div>
+      </div>
+    </section>
+    <footer>THE LOST KINGDOM · EXPLORE · SURVIVE · CONQUER</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
